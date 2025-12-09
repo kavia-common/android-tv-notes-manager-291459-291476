@@ -1,9 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Base application theme for Android TV -->
+    <!-- Base application theme for Android TV using Ocean Professional -->
     <style name="AppTheme" parent="Theme.Leanback">
-        <!-- Customize your theme here -->
-        <item name="android:windowBackground">@color/tv_background</item>
-        <item name="android:colorPrimary">@color/tv_accent</item>
+        <item name="android:windowBackground">@color/ocean_background</item>
+        <item name="android:colorPrimary">@color/ocean_primary</item>
+        <item name="android:colorAccent">@color/ocean_secondary</item>
+        <item name="android:textColorPrimary">@color/ocean_text</item>
+    </style>
+
+    <style name="OceanCard">
+        <item name="android:foreground">?android:attr/selectableItemBackground</item>
+        <item name="android:background">@drawable/bg_card_selector</item>
+        <item name="android:padding">16dp</item>
+    </style>
+
+    <style name="OceanTitleText">
+        <item name="android:textSize">26sp</item>
+        <item name="android:textColor">@color/ocean_text</item>
+    </style>
+
+    <style name="OceanBodyText">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/tv_secondary</item>
     </style>
 </resources>
