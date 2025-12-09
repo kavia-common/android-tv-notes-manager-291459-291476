@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Ocean Notes TV</string>
+    <string name="app_name">NoteBook Pro</string>
 
     <!-- Notes -->
     <string name="notes_title">Your Notes</string>
